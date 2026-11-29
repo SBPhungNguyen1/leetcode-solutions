@@ -1,18 +1,22 @@
 function nextGreaterElement(nums1: number[], nums2: number[]): number[] {
-    const mapNext = new Map<number, number>();
+    const map = new Map<number, number>();
     const stack = [];
-
-    for (const num of nums2) {
-        while (stack.length > 0 && stack[stack.length - 1] < num) {
-            const smallerNum = stack.pop();
-            mapNext.set(smallerNum, num);
+    for (let i = nums2.length - 1; i >= 0; i--) {
+        if (!stack.length) {
+            map.set(nums2[i], -1);
+            stack.push(nums2[i]);
+            continue;
         }
-        stack.push(num);
+        while (stack.length && stack[stack.length - 1] <= nums2[i]) {
+            stack.pop();
+        }
+        map.set(nums2[i], stack.length ? stack[stack.length - 1] : -1);
+        stack.push(nums2[i]);
     }
-
-    while (stack.length > 0) {
-        mapNext.set(stack.pop(), -1);
+    const result = [];
+    for (let i = 0; i < nums1.length; i++) {
+        const value = map.get(nums1[i]);
+        result.push(value);
     }
-
-    return nums1.map(num => mapNext.get(num) || -1);
-}
+    return result;
+};
