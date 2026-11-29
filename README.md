@@ -345,6 +345,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -395,4 +396,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
