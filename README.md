@@ -114,6 +114,7 @@ leetcode-solutions/
 | [1260-shift-2d-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
