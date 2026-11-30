@@ -111,6 +111,7 @@ leetcode-solutions/
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
+| [1260-shift-2d-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -242,6 +243,7 @@ leetcode-solutions/
 | [0735-asteroid-collision](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
+| [1260-shift-2d-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
@@ -267,6 +269,7 @@ leetcode-solutions/
 | [0463-island-perimeter](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
+| [1260-shift-2d-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1260-shift-2d-grid/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
