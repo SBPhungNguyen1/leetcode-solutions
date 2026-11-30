@@ -112,6 +112,7 @@ leetcode-solutions/
 | [1232-check-if-it-is-a-straight-line](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1260-shift-2d-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1260-shift-2d-grid/) | Easy |
+| [1266-minimum-time-visiting-all-points](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -135,6 +136,7 @@ leetcode-solutions/
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
+| [1266-minimum-time-visiting-all-points](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -405,6 +407,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+| [1266-minimum-time-visiting-all-points](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
