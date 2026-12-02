@@ -122,6 +122,7 @@ leetcode-solutions/
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1300-sum-of-mutated-array-closest-to-target](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1300-sum-of-mutated-array-closest-to-target/) | Medium |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
+| [1313-decompress-run-length-encoded-list](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
