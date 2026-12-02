@@ -108,6 +108,7 @@ leetcode-solutions/
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1184-distance-between-bus-stops](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1184-distance-between-bus-stops/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
@@ -187,6 +188,7 @@ leetcode-solutions/
 | [1027-longest-arithmetic-subsequence](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
@@ -211,6 +213,7 @@ leetcode-solutions/
 | [1154-day-of-the-year](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1154-day-of-the-year/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
@@ -239,6 +242,7 @@ leetcode-solutions/
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0977-squares-of-a-sorted-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -274,6 +278,7 @@ leetcode-solutions/
 | [0200-number-of-islands](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -282,6 +287,7 @@ leetcode-solutions/
 | [0463-island-perimeter](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -380,6 +386,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
