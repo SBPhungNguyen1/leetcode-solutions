@@ -219,6 +219,7 @@ leetcode-solutions/
 | [1189-maximum-number-of-balloons](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1309-decrypt-string-from-alphabet-to-integer-mapping/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
