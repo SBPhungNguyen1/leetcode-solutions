@@ -160,6 +160,7 @@ leetcode-solutions/
 | [1323-maximum-69-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1323-maximum-69-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1360-number-of-days-between-two-dates](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 ## Dynamic Programming
@@ -230,6 +231,7 @@ leetcode-solutions/
 | [1221-split-a-string-in-balanced-strings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1309-decrypt-string-from-alphabet-to-integer-mapping/) | Easy |
 | [1332-remove-palindromic-subsequences](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
+| [1360-number-of-days-between-two-dates](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
