@@ -225,6 +225,7 @@ leetcode-solutions/
 | [1202-smallest-string-with-swaps](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1309-decrypt-string-from-alphabet-to-integer-mapping/) | Easy |
+| [1332-remove-palindromic-subsequences](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -379,6 +380,7 @@ leetcode-solutions/
 | [0287-find-the-duplicate-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0844-backspace-string-compare](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1332-remove-palindromic-subsequences](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
 | [2540-minimum-common-value](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 ## Linked List
