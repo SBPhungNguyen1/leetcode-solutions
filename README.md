@@ -128,6 +128,7 @@ leetcode-solutions/
 | [1346-check-if-n-and-its-double-exist](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
@@ -250,6 +251,7 @@ leetcode-solutions/
 | [0287-find-the-duplicate-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0389-find-the-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2850-minimum-moves-to-spread-stones-over-grid/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -268,6 +270,7 @@ leetcode-solutions/
 | [1331-rank-transform-of-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -345,6 +348,7 @@ leetcode-solutions/
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
