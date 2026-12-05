@@ -236,6 +236,7 @@ leetcode-solutions/
 | [1332-remove-palindromic-subsequences](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1332-remove-palindromic-subsequences/) | Easy |
 | [1360-number-of-days-between-two-dates](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [1370-increasing-decreasing-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
+| [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
