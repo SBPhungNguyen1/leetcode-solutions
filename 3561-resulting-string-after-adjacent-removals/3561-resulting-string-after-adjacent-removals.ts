@@ -1,0 +1,12 @@
+const letters = 'abcdefghijklmnopqrstuvwxyz';
+const near: Record<string, Set<string>> = Object.fromEntries([...letters].map((ch, i) => [ch, new Set([letters.at(i - 1)!, letters.at(i - 25)!])]));
+
+function resultingString(s: string): string {
+    const stack = [''];
+    for (const ch of s)
+        if (near[ch].has(stack.at(-1)!))
+            stack.pop();
+        else
+            stack.push(ch);
+    return stack.join('');
+}
