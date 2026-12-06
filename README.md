@@ -131,6 +131,7 @@ leetcode-solutions/
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
+| [1381-design-a-stack-with-increment-operation](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -289,6 +290,7 @@ leetcode-solutions/
 | [0735-asteroid-collision](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0844-backspace-string-compare](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [1381-design-a-stack-with-increment-operation](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
@@ -425,6 +427,7 @@ leetcode-solutions/
 | [0706-design-hashmap](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0706-design-hashmap/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1381-design-a-stack-with-increment-operation](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
