@@ -130,6 +130,7 @@ leetcode-solutions/
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -334,6 +335,7 @@ leetcode-solutions/
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2850-minimum-moves-to-spread-stones-over-grid/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
