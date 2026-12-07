@@ -167,6 +167,7 @@ leetcode-solutions/
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1360-number-of-days-between-two-dates](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
+| [1399-count-largest-group](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1399-count-largest-group/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 ## Dynamic Programming
@@ -216,6 +217,7 @@ leetcode-solutions/
 | [1357-apply-discount-every-n-orders](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1370-increasing-decreasing-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1399-count-largest-group](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1399-count-largest-group/) | Easy |
 | [2540-minimum-common-value](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
@@ -367,6 +369,7 @@ leetcode-solutions/
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1370-increasing-decreasing-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1399-count-largest-group](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1399-count-largest-group/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
