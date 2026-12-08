@@ -7,7 +7,7 @@ function destCity(paths: string[][]): string {
 
     for (let value of hashMap.values()) {
         if (!hashMap.has(value)) {
-        return value;
+            return value;
         }
     }
 };
