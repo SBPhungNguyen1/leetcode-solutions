@@ -189,6 +189,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 ## Hash Table
@@ -248,6 +249,7 @@ leetcode-solutions/
 | [1370-increasing-decreasing-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1370-increasing-decreasing-string/) | Easy |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1417-reformat-the-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1417-reformat-the-string/) | Easy |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
