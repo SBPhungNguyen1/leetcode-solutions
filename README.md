@@ -254,6 +254,7 @@ leetcode-solutions/
 | [1417-reformat-the-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1417-reformat-the-string/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1436-destination-city](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1436-destination-city/) | Easy |
+| [1446-consecutive-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1446-consecutive-characters/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
