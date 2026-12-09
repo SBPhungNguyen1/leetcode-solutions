@@ -135,6 +135,7 @@ leetcode-solutions/
 | [1389-create-target-array-in-the-given-order](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1389-create-target-array-in-the-given-order/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1436-destination-city](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1436-destination-city/) | Easy |
+| [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1437-check-if-all-1s-are-at-least-length-k-places-away/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
