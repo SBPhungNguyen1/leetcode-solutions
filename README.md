@@ -274,6 +274,7 @@ leetcode-solutions/
 | [3331-find-subtree-sizes-after-changes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -449,6 +450,7 @@ leetcode-solutions/
 | [2540-minimum-common-value](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
