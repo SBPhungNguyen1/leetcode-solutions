@@ -177,6 +177,7 @@ leetcode-solutions/
 | [1352-product-of-the-last-k-numbers](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1360-number-of-days-between-two-dates](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [1399-count-largest-group](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1399-count-largest-group/) | Easy |
+| [1486-xor-operation-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -286,6 +287,7 @@ leetcode-solutions/
 | [0389-find-the-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [1486-xor-operation-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2850-minimum-moves-to-spread-stones-over-grid/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
