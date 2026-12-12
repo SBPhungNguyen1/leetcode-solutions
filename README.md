@@ -150,6 +150,7 @@ leetcode-solutions/
 | [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2850-minimum-moves-to-spread-stones-over-grid/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -178,6 +179,7 @@ leetcode-solutions/
 | [1399-count-largest-group](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1399-count-largest-group/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,6 +307,7 @@ leetcode-solutions/
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -433,6 +436,7 @@ leetcode-solutions/
 | [1323-maximum-69-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1323-maximum-69-number/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Two Pointers
