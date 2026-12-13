@@ -270,6 +270,7 @@ leetcode-solutions/
 | [1446-consecutive-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1446-consecutive-characters/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1496-path-crossing](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1496-path-crossing/) | Easy |
+| [1507-reformat-date](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1507-reformat-date/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
