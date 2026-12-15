@@ -185,6 +185,7 @@ leetcode-solutions/
 | [1486-xor-operation-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1518-water-bottles](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1518-water-bottles/) | Easy |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
