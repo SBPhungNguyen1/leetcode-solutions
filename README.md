@@ -147,6 +147,7 @@ leetcode-solutions/
 | [1528-shuffle-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [1550-three-consecutive-odds](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1550-three-consecutive-odds/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
