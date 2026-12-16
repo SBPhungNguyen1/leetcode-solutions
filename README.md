@@ -145,6 +145,7 @@ leetcode-solutions/
 | [1512-number-of-good-pairs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1528-shuffle-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1528-shuffle-string/) | Easy |
+| [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -608,4 +609,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
 <!---LeetCode Topics End-->
