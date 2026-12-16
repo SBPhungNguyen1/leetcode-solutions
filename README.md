@@ -146,6 +146,7 @@ leetcode-solutions/
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1528-shuffle-string](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
+| [1539-kth-missing-positive-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -451,6 +452,7 @@ leetcode-solutions/
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
+| [1539-kth-missing-positive-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [2540-minimum-common-value](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Greedy
