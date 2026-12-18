@@ -148,6 +148,7 @@ leetcode-solutions/
 | [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1550-three-consecutive-odds](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1550-three-consecutive-odds/) | Easy |
+| [1566-detect-pattern-of-length-m-repeated-k-or-more-times](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1566-detect-pattern-of-length-m-repeated-k-or-more-times/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -621,6 +622,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
+| [1566-detect-pattern-of-length-m-repeated-k-or-more-times](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1566-detect-pattern-of-length-m-repeated-k-or-more-times/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Li Chao Tree
 | Problem Name | Difficulty |
