@@ -159,6 +159,7 @@ leetcode-solutions/
 | [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2850-minimum-moves-to-spread-stones-over-grid/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -208,6 +209,7 @@ leetcode-solutions/
 | [2850-minimum-moves-to-spread-stones-over-grid](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2850-minimum-moves-to-spread-stones-over-grid/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Prefix Sum
@@ -219,6 +221,7 @@ leetcode-solutions/
 | [1480-running-sum-of-1d-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -619,4 +622,8 @@ leetcode-solutions/
 | ------- | ------- |
 | [1534-count-good-triplets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
