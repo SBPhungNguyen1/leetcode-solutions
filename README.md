@@ -155,6 +155,7 @@ leetcode-solutions/
 | [1992-find-all-groups-of-farmland](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2540-minimum-common-value](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2540-minimum-common-value/) | Easy |
@@ -358,6 +359,7 @@ leetcode-solutions/
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
@@ -420,6 +422,7 @@ leetcode-solutions/
 | [0503-next-greater-element-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
