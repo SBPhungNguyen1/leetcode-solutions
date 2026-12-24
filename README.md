@@ -175,6 +175,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0268-missing-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [1154-day-of-the-year](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1154-day-of-the-year/) | Easy |
 | [1175-prime-arrangements](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1175-prime-arrangements/) | Easy |
 | [1185-day-of-the-week](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1185-day-of-the-week/) | Easy |
@@ -647,4 +648,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
