@@ -203,6 +203,7 @@ leetcode-solutions/
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +321,7 @@ leetcode-solutions/
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -393,6 +395,7 @@ leetcode-solutions/
 | [3360-stone-removal-game](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
