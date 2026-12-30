@@ -13,7 +13,6 @@ function reorderSpaces(text: string): string {
     const gap = Math.floor(spaces / (words.length - 1));
     const remain = spaces % (words.length - 1);
 
-    console.log(gap, remain);
 
     for (let i = 0; i < words.length - 1; i++) {
         result += words[i] + " ".repeat(gap);
