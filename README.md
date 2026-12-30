@@ -675,4 +675,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1587-bank-account-summary-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1587-bank-account-summary-ii/) | Easy |
 <!---LeetCode Topics End-->
