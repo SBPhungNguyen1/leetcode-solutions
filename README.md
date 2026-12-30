@@ -314,6 +314,7 @@ leetcode-solutions/
 | [1544-make-the-string-great](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1556-thousand-separator](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1556-thousand-separator/) | Easy |
 | [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1576-replace-all-s-to-avoid-consecutive-repeating-characters/) | Easy |
+| [1592-rearrange-spaces-between-words](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1592-rearrange-spaces-between-words/) | Easy |
 | [1598-crawler-log-folder](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1598-crawler-log-folder/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
