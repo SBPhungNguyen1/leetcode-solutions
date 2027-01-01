@@ -494,6 +494,7 @@ leetcode-solutions/
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0268-missing-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1027-longest-arithmetic-subsequence](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
 | [1201-ugly-number-iii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
@@ -684,4 +685,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1587-bank-account-summary-ii](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/1587-bank-account-summary-ii/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/SBPhungNguyen1/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
